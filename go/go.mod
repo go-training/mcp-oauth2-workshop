@@ -1,6 +1,6 @@
 module github.com/go-training/mcp-oauth2-workshop/go
 
-go 1.26.10
+go 1.26.12
 
 require (
 	github.com/MicahParks/keyfunc/v3 v3.9.2
