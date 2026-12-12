@@ -1,7 +1,6 @@
 package workshop
 
 import (
-	"context"
 	"net/http"
 	"net/http/httptest"
 	"testing"
@@ -59,7 +58,7 @@ func TestTrustedURL(t *testing.T) {
 
 func TestHandlerBoundary(t *testing.T) {
 	h, err := NewHandler(
-		context.Background(),
+		t.Context(),
 		Config{Lab: 1, Resource: "http://localhost:8000/mcp"},
 	)
 	if err != nil {
